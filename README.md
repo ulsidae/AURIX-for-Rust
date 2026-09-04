@@ -1,6 +1,10 @@
 # AURIX for Rust
 
+<img src="https://github.com/ulsidae/AURIX-for-Rust/blob/main/docs/img.jpg" height="400"/>
+
 > **Privacy-first AI Productivity Coach powered by Local LLMs**
+
+🌐 [Korean Version (한국어판)](https://github.com/ulsidae/AURIX-for-Rust/blob/main/docs/kr.md)
 
 AURIX is a **local AI-powered productivity management system** designed to help users improve their productivity.
 
