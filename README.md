@@ -4,7 +4,7 @@
 
 > **Privacy-first AI Productivity Coach powered by Local LLMs**
 
-🌐 [Korean Version (한국어판)](https://github.com/ulsidae/AURIX-for-Rust/blob/main/docs/kr.md)
+🔗[Test Video](https://www.youtube.com/watch?v=6a1gXIvMklw)  | 🌐 [Korean Version (한국어판)](https://github.com/ulsidae/AURIX-for-Rust/blob/main/docs/kr.md)
 
 AURIX is a **local AI-powered productivity management system** designed to help users improve their productivity.
 
